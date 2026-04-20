@@ -70,6 +70,8 @@ Browser automation enables programmatic control of web browsers for testing, scr
   - Claude Code integration via MCP
   - **Best for:** Complex workflows, AI-driven testing
 
+- **[OpenMagic](https://github.com/Kalmuraee/OpenMagic)** - AI-powered coding toolbar for any web app. Captures element context, previews diffs, and applies approved changes through a reverse proxy.
+
 - **[Autogen Browser](https://github.com/microsoft/autogen)** - Multi-agent browser automation
   - AI agent coordination
   - Complex task decomposition
